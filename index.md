@@ -1,9 +1,8 @@
 ---
-layout: default
+layout: archive
 title: Posts
+author_profile: true
 ---
-# Posts
-
 {% for post in site.posts %}
-- [{{ post.title }}]({{ post.url | relative_url }}) ({{ post.date | date: "%B %-d, %Y" }})<br>{{ post.description }}
+{% include archive-single.html %}
 {% endfor %}
