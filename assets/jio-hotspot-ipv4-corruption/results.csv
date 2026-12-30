@@ -1,0 +1,17 @@
+date,test,path,ipv4_packet_bytes,ok,total,unit,note
+2026-12-30,https upload 300 KB (test 1),ipv4,,3,30,uploads,
+2026-12-30,https upload 300 KB (test 1),native ipv6,,30,30,uploads,
+2026-12-30,https upload 300 KB (test 2),ipv4,,0,30,uploads,interleaved with the nat64 row
+2026-12-30,https upload 300 KB (test 2),ipv6 to carrier nat64,,30,30,uploads,same IPv4 server as the ipv4 row
+2026-12-30,https upload 300 KB (test 3),ipv4,,1,30,uploads,
+2026-12-30,https upload 300 KB (test 3),native ipv6,,30,30,uploads,
+2026-12-30,https download 300 KB,ipv4,,20,20,downloads,
+2026-12-30,ping to internet host,ipv4,1256-1280,360,360,replies,nine sizes with 40 pings each
+2026-12-30,ping to internet host,ipv4,1281,20,40,replies,
+2026-12-30,ping to internet host,ipv4,1300,22,40,replies,
+2026-12-30,ping to internet host,ipv4,1480,28,40,replies,
+2026-12-30,ping to the phone,ipv4,1280-1500,200,200,replies,five sizes with 40 pings each
+2026-12-30,tcp segments intact,ipv4,1052,720,720,segments,one segment in flight per connection
+2026-12-30,tcp segments intact,ipv4,1280,1728,1728,segments,one segment in flight per connection
+2026-12-30,tcp segments intact,ipv4,1281,415,608,segments,one segment in flight per connection; 11 of 30 uploads timed out and are not counted
+2026-12-30,tcp segments intact,ipv4,1300,1310,1344,segments,one segment in flight per connection

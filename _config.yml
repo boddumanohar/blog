@@ -1,1 +1,12 @@
+title: Manohar Reddy
+description: Notes on networking, storage, and Kubernetes
+url: https://boddumanohar.github.io
+baseurl: /blog
 theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post, author: Manohar Reddy}
