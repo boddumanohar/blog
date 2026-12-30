@@ -9,6 +9,7 @@ remote_theme: mmistakes/minimal-mistakes@4.26.2
 minimal_mistakes_skin: default
 enable_copy_code_button: true
 search: true
+bing_site_verification: "B195C15394CD58FB932E5CA4A01541B1"
 
 author:
   name: Manohar Reddy
